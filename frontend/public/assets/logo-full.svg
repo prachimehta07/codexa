@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-label="Codexa logo">
+  <defs>
+    <linearGradient id="xg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="520" height="140" fill="none" />
+  <g transform="translate(10 10)">
+    <svg x="0" y="0" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#7c3aed" />
+          <stop offset="1" stop-color="#4f46e5" />
+        </linearGradient>
+        <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#8b5cf6" />
+          <stop offset="1" stop-color="#6366f1" />
+        </linearGradient>
+        <linearGradient id="g3" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#6d28d9" />
+          <stop offset="1" stop-color="#4c1d95" />
+        </linearGradient>
+        <linearGradient id="g4" x1="1" y1="1" x2="0" y2="0">
+          <stop offset="0" stop-color="#7c3aed" />
+          <stop offset="1" stop-color="#5b21b6" />
+        </linearGradient>
+      </defs>
+      <g transform="translate(10 10)">
+        <polygon points="40,0 70,15 55,45 25,30" fill="url(#g1)" />
+        <polygon points="70,15 100,40 70,55 55,45" fill="url(#g2)" />
+        <polygon points="55,45 70,55 40,100 25,70" fill="url(#g3)" />
+        <polygon points="25,30 55,45 25,70 0,40" fill="url(#g4)" />
+      </g>
+    </svg>
+  </g>
+  <text x="155" y="88" font-family="Montserrat, Arial, sans-serif" font-size="72" font-weight="700" fill="#f8fafc" letter-spacing="1">code</text>
+  <text x="328" y="88" font-family="Montserrat, Arial, sans-serif" font-size="72" font-weight="700" fill="url(#xg)" letter-spacing="1">x</text>
+  <text x="365" y="88" font-family="Montserrat, Arial, sans-serif" font-size="72" font-weight="700" fill="#f8fafc" letter-spacing="1">a</text>
+</svg>
